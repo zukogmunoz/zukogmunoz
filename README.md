@@ -15,4 +15,4 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
-[![Typing header](https://gitshine.com/typing?lines=Hi,+I%27m+Ada+%F0%9F%91%8B;I+build+compilers+and+tiny+tools;Currently%3A+a+Rust+database)](https://gitshine.com/widgets)
+[![Typing header](https://gitshine.com/typing?lines=Hi,+I%27m+Zukog+%F0%9F%91%8B;I+build+scalable+web+and+mobile+apps;Currently%3A+exploring+better+ways+to+build+software&theme=dark)](https://gitshine.com/widgets)
